@@ -1,7 +1,7 @@
 # GenKALM
 A Generalized Kalman Filter Augmented Deep-Learning based Approach for Autonomous Landing in MAVs
 
-![LandingImage]()
+![LandingImage](https://github.com/Matnay/GenKALM/blob/master/simulation.png)
 
 This code implements our pipeline described in the paper below
 Paper: https://arxiv.org/abs/2109.15114
