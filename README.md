@@ -1,14 +1,14 @@
 # GenKALM
 A Generalized Kalman Filter Augmented Deep-Learning based Approach for Autonomous Landing in MAVs
 
-This code implements our pipeline described in the paper below
+![LandingImage]()
 
+This code implements our pipeline described in the paper below
 Paper: https://arxiv.org/abs/2109.15114
 
 #### Disclaimer
 
 GenKALM has been tested under ROS Melodic with Ubuntu 18.04. This is research code, any fitness for a particular purpose is disclaimed.
-
 
 #### Citing
 
@@ -98,4 +98,20 @@ cd <workspace_name>
 source devel/setup.bash
 python models/detect_ros.py
 ```
-#### Credits
+#### Bibliography
+
+This work used the ROS package ([Repository](https://github.com/MikeS96/autonomous_landing_uav)) from the work of [paper](https://arxiv.org/abs/2108.06616), the citation can be seen below :
+```
+@article{alsuav,
+	title        = {Monocular Visual Autonomous Landing System for Quadcopter Drones using Software in the Loop},
+	author       = {Saavedra-Ruiz, Miguel and Pinto-Vargas, Ana Maria and Romero-Cano, Victor},
+	year         = 2021,
+	journal      = {IEEE Aerospace and Electronic Systems Magazine},
+	volume       = {},
+	number       = {},
+	pages        = {1--1},
+	doi          = {10.1109/MAES.2021.3115208}
+}
+```
+
+
