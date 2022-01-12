@@ -4,8 +4,7 @@ A Generalized Kalman Filter Augmented Deep-Learning based Approach for Autonomou
 ![LandingImage](https://github.com/Matnay/GenKALM/blob/master/simulation.png)
 
 This code implements our pipeline described in the paper below
-Paper: https://arxiv.org/abs/2109.15114
-
+Paper: https://ieeexplore.ieee.org/abstract/document/9588758
 #### Disclaimer
 
 GenKALM has been tested under ROS Melodic with Ubuntu 18.04. This is research code, any fitness for a particular purpose is disclaimed.
