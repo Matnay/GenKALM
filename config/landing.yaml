@@ -1,0 +1,19 @@
+detector:
+  confidence: 0.5
+  max_coast: 1.0          # s, how long to predict without a detection
+  process_noise: 200.0    # px/s^2
+  measurement_noise: 4.0  # px
+
+landing_controller:
+  takeoff_height: 3.5     # m
+  land_height: 0.5        # m, hand over to AUTO.LAND below this
+  descent_rate: 0.3       # m/s
+  centre_tolerance: 20.0  # px
+  angle_tolerance: 5.0    # deg
+  state_timeout: 0.5      # s, hover when the pad state is older than this
+  search_timeout: 5.0     # s, climb back to takeoff_height after this
+  # Gains are tuned at takeoff_height and scaled down with altitude
+  # x is forward (image y), y is left (image x)
+  pid_x: {kp: 0.006, ki: 0.00006, kd: 0.000005, limit: 0.75}
+  pid_y: {kp: 0.005, ki: 0.00005, kd: 0.000004, limit: 0.75}
+  pid_yaw: {kp: 0.004, ki: 0.00001, kd: 0.000002, limit: 0.35}

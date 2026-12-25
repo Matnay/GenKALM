@@ -1,0 +1,17 @@
+<launch>
+  <arg name="model" doc="Path to the trained detector weights"/>
+  <arg name="image_topic" default="/quad_f450_camera/camera_link/raw_image"/>
+  <!-- Arms and switches to OFFBOARD without the pilot: simulation only -->
+  <arg name="auto_arm" default="false"/>
+
+  <rosparam command="load" file="$(find landing_detection)/config/landing.yaml"/>
+
+  <node pkg="landing_detection" type="detector_node.py" name="detector" output="screen">
+    <param name="model" value="$(arg model)"/>
+    <remap from="image" to="$(arg image_topic)"/>
+  </node>
+
+  <node pkg="landing_detection" type="landing_controller" name="landing_controller" output="screen" required="true">
+    <param name="auto_arm" value="$(arg auto_arm)"/>
+  </node>
+</launch>
